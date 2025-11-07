@@ -1,0 +1,15 @@
+# Maven & Java
+target/
+*.class
+*.log
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# Backup & temporary
+*.bak
