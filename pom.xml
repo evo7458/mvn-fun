@@ -6,11 +6,12 @@
 
   <modelVersion>4.0.0</modelVersion>
 
-  <groupId>com.mycompany.app</groupId>
-  <artifactId>my-app</artifactId>
+  <!-- 🔁 NEU: GAV auf 'de.factorizer' / 'factorizer' umgestellt -->
+  <groupId>de.factorizer</groupId>
+  <artifactId>factorizer</artifactId>
   <version>1.0-SNAPSHOT</version>
 
-  <name>my-app</name>
+  <name>factorizer</name>
   <url>http://www.example.com</url>
 
   <properties>
@@ -72,7 +73,8 @@
           <archive>
             <manifest>
               <addClasspath>true</addClasspath>
-              <mainClass>com.mycompany.app.App</mainClass>
+              <!-- 🔁 WICHTIG: neue Main-Class im neuen Package -->
+              <mainClass>de.factorizer.App</mainClass>
             </manifest>
           </archive>
         </configuration>
@@ -81,4 +83,3 @@
   </build>
 
 </project>
-
