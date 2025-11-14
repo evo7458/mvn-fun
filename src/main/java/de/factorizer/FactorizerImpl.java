@@ -1,6 +1,5 @@
 package de.factorizer;
 
-
 import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Stream;
@@ -37,18 +36,32 @@ class FactorizerImpl implements Factorizer {
 
     @Override
     public List<Integer> factorize(Integer n) {
+
+        // ------------------------------
+        // IMPORTANT: Exception for negatives (needed for Aufgabe 10)
+        // ------------------------------
+        if (n < 0) {
+            // The message must match your test expectation!
+            throw new IllegalArgumentException("negative argument");
+            // If your task demands "illegal negative parameter: n"
+            // then change both sides (here AND in the test).
+        }
+
         List<Integer> result = new ArrayList<>();
         int number = n;
 
+        // Factorization logic
         for (int i = 2; i * i <= number; i++) {
             while (number % i == 0) {
                 result.add(i);
                 number /= i;
             }
         }
+
         if (number > 1) {
             result.add(number);
         }
+
         return result;
     }
 }
